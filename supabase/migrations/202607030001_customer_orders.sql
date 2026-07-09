@@ -93,7 +93,7 @@ begin
   values (
     new.id,
     coalesce(new.raw_user_meta_data->>'first_name', 'Client'),
-    coalesce(new.raw_user_meta_data->>'last_name', 'Edo-San'),
+    coalesce(new.raw_user_meta_data->>'last_name', 'Client'),
     coalesce(new.raw_user_meta_data->>'phone', ''),
     lower(new.email),
     coalesce(new.raw_user_meta_data->>'default_address', '')

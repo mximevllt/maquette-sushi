@@ -77,10 +77,10 @@ import type { BackOfficeCustomer } from "@/lib/supabase/types";
 export const Route = createFileRoute("/admin")({
   head: () => ({
     meta: [
-      { title: "Back-office Edo-San Sushi" },
+      { title: "Back-office Maison Sushi" },
       {
         name: "description",
-        content: "Interface de gestion Edo-San Sushi pour commandes, menu, livraison, promotions et statistiques.",
+        content: "Interface de gestion Maison Sushi pour commandes, menu, livraison, promotions et statistiques.",
       },
     ],
   }),
@@ -169,9 +169,9 @@ const ordersSeed: AdminOrder[] = [
   {
     id: "CMD-1042",
     client: "Justine Martin",
-    phone: "06 18 42 31 09",
+    phone: "06 00 00 00 01",
     email: "justine.martin@email.com",
-    address: "18 rue Marceau, Le Val",
+    address: "18 rue des Lilas, Ville principale",
     distance: 1.8,
     status: "Nouvelle",
     channel: "Livraison",
@@ -190,9 +190,9 @@ const ordersSeed: AdminOrder[] = [
   {
     id: "CMD-1041",
     client: "Hugo Perrin",
-    phone: "06 77 10 88 41",
+    phone: "06 00 00 00 02",
     email: "hugo.perrin@email.com",
-    address: "Place de la mairie, Cotignac",
+    address: "12 place Centrale, Ville secondaire",
     distance: 7.4,
     status: "En préparation",
     channel: "Retrait",
@@ -214,9 +214,9 @@ const ordersSeed: AdminOrder[] = [
   {
     id: "CMD-1040",
     client: "Nadia Rossi",
-    phone: "06 44 23 90 11",
+    phone: "06 00 00 00 03",
     email: "nadia.rossi@email.com",
-    address: "Chemin des Prés, Le Val",
+    address: "7 chemin des Prés, Ville principale",
     distance: 3.2,
     status: "Prête",
     channel: "Livraison",
@@ -240,9 +240,9 @@ const ordersSeed: AdminOrder[] = [
   {
     id: "CMD-1039",
     client: "Marc Vallon",
-    phone: "06 02 50 77 65",
+    phone: "06 00 00 00 04",
     email: "marc.vallon@email.com",
-    address: "Rue des Aires, Montfort-sur-Argens",
+    address: "24 rue des Aires, Ville voisine",
     distance: 12.1,
     status: "Terminée",
     channel: "Livraison",
@@ -271,13 +271,13 @@ const clientsSeed: Client[] = [
     name: "Justine Martin",
     firstName: "Justine",
     lastName: "Martin",
-    phone: "06 18 42 31 09",
+    phone: "06 00 00 00 01",
     email: "justine.martin@email.com",
     orders: 18,
     spent: 742,
     average: 41.2,
     lastOrder: "Aujourd'hui",
-    address: "18 rue Marceau, Le Val",
+    address: "18 rue des Lilas, Ville principale",
     status: "VIP",
     topProducts: ["California Saumon Cheese", "Gyoza", "Poke Saumon"],
   },
@@ -287,13 +287,13 @@ const clientsSeed: Client[] = [
     name: "Hugo Perrin",
     firstName: "Hugo",
     lastName: "Perrin",
-    phone: "06 77 10 88 41",
+    phone: "06 00 00 00 02",
     email: "hugo.perrin@email.com",
     orders: 9,
     spent: 438,
     average: 48.7,
     lastOrder: "Aujourd'hui",
-    address: "Place de la mairie, Cotignac",
+    address: "12 place Centrale, Ville secondaire",
     status: "Régulier",
     topProducts: ["Box Signature", "Oasis"],
   },
@@ -303,13 +303,13 @@ const clientsSeed: Client[] = [
     name: "Nadia Rossi",
     firstName: "Nadia",
     lastName: "Rossi",
-    phone: "06 44 23 90 11",
+    phone: "06 00 00 00 03",
     email: "nadia.rossi@email.com",
     orders: 3,
     spent: 98,
     average: 32.6,
     lastOrder: "Hier",
-    address: "Chemin des Prés, Le Val",
+    address: "7 chemin des Prés, Ville principale",
     status: "Nouveau",
     topProducts: ["Maki Saumon Cheese", "Soupe miso", "Mochis Yuzu"],
   },
@@ -319,13 +319,13 @@ const clientsSeed: Client[] = [
     name: "Marc Vallon",
     firstName: "Marc",
     lastName: "Vallon",
-    phone: "06 02 50 77 65",
+    phone: "06 00 00 00 04",
     email: "marc.vallon@email.com",
     orders: 14,
     spent: 1094,
     average: 78.1,
     lastOrder: "Lundi",
-    address: "Rue des Aires, Montfort-sur-Argens",
+    address: "24 rue des Aires, Ville voisine",
     status: "VIP",
     topProducts: ["Torei California", "Yakitori Poulet Caramel", "Poke Mixte"],
   },
@@ -657,9 +657,9 @@ function AdminSidebar({
     <aside className="fixed inset-y-0 left-0 z-30 hidden w-[280px] border-r border-cream/10 bg-ink-elevated md:flex md:flex-col">
       <div className="border-b border-cream/10 px-6 py-5">
         <a href="/" className="flex items-center gap-3">
-          <img src="/edo-assets/01-Logo-Edo-San-Sushi-blanc.png" alt="" className="h-10 w-10 object-contain" />
+          <img src="/restaurant-assets/logo.svg" alt="" className="h-10 w-10 object-contain" />
           <div>
-            <p className="font-display text-xl leading-none text-cream">Edo-San</p>
+            <p className="font-display text-xl leading-none text-cream">Maison</p>
             <p className="text-xs uppercase tracking-[0.24em] text-muted-foreground">Back-office</p>
           </div>
         </a>
@@ -719,7 +719,7 @@ function AdminTopbar({
     <header className="sticky top-0 z-20 border-b border-cream/10 bg-ink/95 backdrop-blur">
       <div className="flex min-h-[76px] flex-wrap items-center justify-between gap-3 px-4 py-3 md:px-6 xl:px-8">
         <div>
-          <p className="text-xs uppercase tracking-[0.24em] text-muted-foreground">Edo-San Sushi</p>
+          <p className="text-xs uppercase tracking-[0.24em] text-muted-foreground">Maison Sushi</p>
           <div className="mt-1 flex flex-wrap items-center gap-3">
             <h1 className="font-display text-2xl leading-none text-cream md:text-3xl">{sectionLabel}</h1>
             <StatusBadge tone={paused ? "warning" : "success"}>{paused ? "Commandes en pause" : "Boutique ouverte"}</StatusBadge>
@@ -1465,7 +1465,7 @@ function DeliveryPage({
       {activeTab === "Zones" && (
         <Panel title="Zones de livraison">
           <div className="grid gap-3 md:grid-cols-3">
-            {["Le Val", "Cotignac", "Montfort-sur-Argens", "Carcès", "Brignoles", "Correns"].map((zone, index) => (
+            {["Zone 1", "Zone 2", "Zone 3", "Zone 4", "Zone 5", "Zone 6"].map((zone, index) => (
               <div key={zone} className="rounded-2xl border border-cream/10 bg-ink p-4">
                 <p className="font-semibold text-cream">{zone}</p>
                 <p className="mt-1 text-sm text-muted-foreground">{2 + index * 1.8} km · {formatPrice(3.5 + index)}</p>
@@ -1535,7 +1535,7 @@ function PromotionsPage({
     setEditing({
       id: `promo-${Date.now()}`,
       title: "Nouvelle promotion",
-      subtitle: "Offre temporaire Edo-San",
+      subtitle: "Offre temporaire Maison Sushi",
       start: toISODate(new Date()),
       end: addDaysISO(7),
       discountPercent: 15,
@@ -1757,7 +1757,7 @@ function StatsPage() {
           <InsightGrid items={["Gyoza + California", "Poke + Mochi", "Plateau + Boissons", "Maki + Soupe"]} />
         </Panel>
         <Panel title="Performance par zone">
-          <InsightGrid items={["Le Val 42%", "Cotignac 28%", "Brignoles 14%", "Carcès 9%"]} />
+          <InsightGrid items={["Zone 1 42%", "Zone 2 28%", "Zone 3 14%", "Zone 4 9%"]} />
         </Panel>
       </div>
     </div>
@@ -1845,10 +1845,10 @@ function SettingsPage() {
       <div className="grid gap-5 xl:grid-cols-2">
         <Panel title="Restaurant">
           <div className="grid gap-3 md:grid-cols-2">
-            <SettingField label="Nom" value="Edo-San Sushi" />
-            <SettingField label="Téléphone" value="+33 4 94 59 29 03" />
-            <SettingField label="Adresse cuisine" value="6 rue Marceau, Le Val" />
-            <SettingField label="Email" value="contact@edosan-sushi.com" />
+            <SettingField label="Nom" value="Maison Sushi" />
+            <SettingField label="Téléphone" value="+33 0 00 00 00 00" />
+            <SettingField label="Adresse cuisine" value="Adresse à renseigner" />
+            <SettingField label="Email" value="contact@restaurant-sushi.fr" />
           </div>
         </Panel>
         <Panel title="Notifications">
@@ -1867,9 +1867,9 @@ function SettingsPage() {
 
 function UsersPage() {
   const users = [
-    { name: "Manager Edo-San", role: "Administrateur", email: "manager@edo-san.fr", status: "Actif" },
-    { name: "Cuisine", role: "Préparation", email: "cuisine@edo-san.fr", status: "Actif" },
-    { name: "Livreur", role: "Livraison", email: "livraison@edo-san.fr", status: "Invité" },
+    { name: "Manager", role: "Administrateur", email: "manager@restaurant-sushi.fr", status: "Actif" },
+    { name: "Cuisine", role: "Préparation", email: "cuisine@restaurant-sushi.fr", status: "Actif" },
+    { name: "Livreur", role: "Livraison", email: "livraison@restaurant-sushi.fr", status: "Invité" },
   ];
   return (
     <div className="space-y-5">

@@ -88,8 +88,8 @@ export type AdminStoreState = {
   updatedAt: string;
 };
 
-export const adminStoreKey = "edo-san-admin-store";
-export const adminStoreEvent = "edo-san-admin-store-change";
+export const adminStoreKey = "maison-sushi-admin-store";
+export const adminStoreEvent = "maison-sushi-admin-store-change";
 
 const days = ["Lundi", "Mardi", "Mercredi", "Jeudi", "Vendredi", "Samedi", "Dimanche"];
 
@@ -173,8 +173,8 @@ export function writePublishedAdminStore(state: AdminStoreState) {
   const next = { ...state, updatedAt: new Date().toISOString() };
   window.localStorage.setItem(adminStoreKey, JSON.stringify(next));
   window.dispatchEvent(new Event(adminStoreEvent));
-  window.dispatchEvent(new Event("edo-san-closure-change"));
-  window.dispatchEvent(new Event("edo-san-promotions-change"));
+  window.dispatchEvent(new Event("maison-sushi-closure-change"));
+  window.dispatchEvent(new Event("maison-sushi-promotions-change"));
   return next;
 }
 

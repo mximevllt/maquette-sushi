@@ -50,7 +50,7 @@
 :root {
   --radius: 0.625rem;
 
-  /* Edo-San palette */
+  /* Restaurant palette */
   --ink: oklch(0.18 0.005 30); /* #121212 warm charcoal */
   --ink-elevated: oklch(0.22 0.006 30);
   --cream: oklch(0.95 0.014 80); /* #F5F2EB warm oatmeal */

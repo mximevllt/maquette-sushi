@@ -1,8 +1,8 @@
 import { motion } from "framer-motion";
 import hero from "@/assets/hero-sushi.jpg";
-import { CustomerAccess } from "@/components/edo/CustomerAccess";
+import { CustomerAccess } from "@/components/restaurant/CustomerAccess";
 
-const logo = "/edo-assets/01-Logo-Edo-San-Sushi-blanc.png";
+const logo = "/restaurant-assets/logo.svg";
 
 export function Hero() {
   return (
@@ -17,10 +17,10 @@ export function Hero() {
         >
           <div className="mb-6 flex items-center gap-3">
             <img src={logo} alt="" aria-hidden className="h-10 w-10 object-contain" />
-            <span className="text-xs uppercase tracking-[0.3em] text-muted-foreground">Cotignac · Le Val</span>
+            <span className="text-xs uppercase tracking-[0.3em] text-muted-foreground">Sushi · Traiteur</span>
           </div>
           <h1 className="font-display text-[clamp(3rem,8vw,6.5rem)] leading-[0.95] text-cream">
-            Edo-San
+            Maison
             <br />
             <span className="text-crimson">Sushi</span>
           </h1>
@@ -45,7 +45,7 @@ export function Hero() {
           <div className="relative aspect-square w-full overflow-hidden rounded-3xl border border-cream/10 bg-ink-elevated">
             <img
               src={hero}
-              alt="Plateau de sushi premium Edo-San"
+              alt="Plateau de sushi premium"
               width={1024}
               height={1024}
               className="h-full w-full object-cover"

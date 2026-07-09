@@ -3,7 +3,7 @@ import { CATEGORIES, type Category } from "@/data/menu";
 import { ShoppingBag } from "lucide-react";
 import { useCart } from "@/lib/cart-context";
 
-const logo = "/edo-assets/01-Logo-Edo-San-Sushi-blanc.png";
+const logo = "/restaurant-assets/logo.svg";
 
 export function CategoryNav({
   onOpenCart,
@@ -55,9 +55,9 @@ export function CategoryNav({
   return (
     <div className="sticky top-0 z-40 h-[68px] w-full max-w-full border-b border-cream/10 bg-ink">
       <div className="mx-auto flex h-full w-full max-w-[1500px] items-center gap-3 px-4 lg:px-8">
-          <a href="#top" aria-label="Edo-San Sushi" className="flex shrink-0 items-center gap-2">
+          <a href="#top" aria-label="Maison Sushi" className="flex shrink-0 items-center gap-2">
             <img src={logo} alt="" aria-hidden className="h-9 w-9 object-contain" />
-            <span className="hidden font-display text-lg text-cream sm:inline">Edo-San</span>
+            <span className="hidden font-display text-lg text-cream sm:inline">Maison</span>
           </a>
           <div className="relative min-w-0 flex-1">
             <div

@@ -1,4 +1,4 @@
-# Supabase Edo-San
+# Supabase Maison Sushi
 
 Projet Supabase :
 
@@ -21,7 +21,7 @@ Ne jamais commiter `.env.local`.
 ## Appliquer la base clients
 
 1. Ouvrir Supabase.
-2. Sélectionner le projet `Edo-San`.
+2. Sélectionner le projet `Maison Sushi`.
 3. Aller dans `SQL Editor`.
 4. Cliquer sur `New query`.
 5. Ouvrir le fichier `supabase/migrations/202607030001_customer_orders.sql`.

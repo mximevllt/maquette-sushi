@@ -64,7 +64,7 @@ export const createPaymentIntent = createServerFn({ method: "POST" })
         customerPhone: data.customer.phone,
         deliveryAddress: `${data.delivery.number} ${data.delivery.street}, ${data.delivery.city}`,
         deliverySlot: `${data.delivery.date} ${data.delivery.time}`,
-        source: "edo-san-web",
+        source: "maison-sushi-web",
       },
       shipping: {
         name: data.customer.name,

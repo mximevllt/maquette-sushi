@@ -1,20 +1,20 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Phone, Mail, MapPin } from "lucide-react";
-import { Navbar } from "@/components/edo/Navbar";
+import { Navbar } from "@/components/restaurant/Navbar";
 
 export const Route = createFileRoute("/evenements")({
   head: () => ({
     meta: [
-      { title: "Évènements — Edo-San Sushi" },
+      { title: "Évènements — Maison Sushi" },
       {
         name: "description",
         content:
           "Prestation sushi sur mesure pour vos évènements : anniversaires, séminaires, mariages, traiteur, buffet sushi et animations. Livraison, sur site ou sur place.",
       },
-      { property: "og:title", content: "Évènements — Edo-San Sushi" },
+      { property: "og:title", content: "Évènements — Maison Sushi" },
       {
         property: "og:description",
-        content: "Prestation sushi sur mesure pour vos évènements à Cotignac, Le Val et alentours.",
+        content: "Prestation sushi sur mesure pour vos évènements et alentours.",
       },
     ],
   }),
@@ -28,7 +28,7 @@ function EvenementsPage() {
       <main className="mx-auto max-w-3xl px-4 pb-24 pt-32 lg:pt-40">
         <header className="mb-12 text-center">
           <span className="text-xs uppercase tracking-[0.3em] text-muted-foreground">
-            Edo-San · Sur mesure
+            Maison Sushi · Sur mesure
           </span>
           <h1 className="mt-4 font-display text-[clamp(2.5rem,7vw,5rem)] leading-[0.95] text-cream">
             Évènements
@@ -37,7 +37,7 @@ function EvenementsPage() {
 
         <section className="rounded-3xl border border-cream/10 bg-ink-elevated p-8 md:p-12">
           <p className="text-lg leading-relaxed text-cream">
-            Edo-San Sushi s'adapte, nous vous proposons une prestation sur mesure pour vos
+            Maison Sushi s'adapte, nous vous proposons une prestation sur mesure pour vos
             évènements :
           </p>
           <p className="mt-4 text-base leading-relaxed text-muted-foreground">
@@ -62,10 +62,10 @@ function EvenementsPage() {
               <div>
                 <p className="text-xs uppercase tracking-[0.2em] text-muted-foreground">Téléphone</p>
                 <a
-                  href="tel:+33494592903"
+                  href="tel:+33000000000"
                   className="mt-1 block text-lg text-cream transition hover:text-crimson"
                 >
-                  +33 4 94 59 29 03
+                  +33 0 00 00 00 00
                 </a>
               </div>
             </li>
@@ -77,10 +77,10 @@ function EvenementsPage() {
               <div>
                 <p className="text-xs uppercase tracking-[0.2em] text-muted-foreground">E-mail</p>
                 <a
-                  href="mailto:contact@edosan-sushi.com"
+                  href="mailto:contact@restaurant-sushi.fr"
                   className="mt-1 block text-lg text-cream transition hover:text-crimson"
                 >
-                  contact@edosan-sushi.com
+                  contact@restaurant-sushi.fr
                 </a>
               </div>
             </li>
@@ -92,9 +92,9 @@ function EvenementsPage() {
               <div>
                 <p className="text-xs uppercase tracking-[0.2em] text-muted-foreground">Adresses</p>
                 <p className="mt-1 text-lg leading-relaxed text-cream">
-                  6, rue Marceau, 83143 Le Val
+                  Adresse principale à renseigner
                   <br />
-                  Zone Loup à Loup, 83570 Cotignac
+                  Adresse secondaire à renseigner
                 </p>
               </div>
             </li>

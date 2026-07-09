@@ -2,12 +2,12 @@ import { createFileRoute } from "@tanstack/react-router";
 import { useEffect, useMemo, useState } from "react";
 import { CartProvider } from "@/lib/cart-context";
 import { CustomerProvider } from "@/lib/supabase/auth-context";
-import { Hero } from "@/components/edo/Hero";
-import { CategoryNav } from "@/components/edo/CategoryNav";
-import { ProductCard } from "@/components/edo/ProductCard";
-import { DesktopCart, MobileCart } from "@/components/edo/Cart";
-import { Navbar } from "@/components/edo/Navbar";
-import { AutoMixInfo } from "@/components/edo/AutoMixInfo";
+import { Hero } from "@/components/restaurant/Hero";
+import { CategoryNav } from "@/components/restaurant/CategoryNav";
+import { ProductCard } from "@/components/restaurant/ProductCard";
+import { DesktopCart, MobileCart } from "@/components/restaurant/Cart";
+import { Navbar } from "@/components/restaurant/Navbar";
+import { AutoMixInfo } from "@/components/restaurant/AutoMixInfo";
 import { AlertTriangle } from "lucide-react";
 import {
   adminStoreEvent,
@@ -22,13 +22,13 @@ import {
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Edo-San Sushi — Artisanal Sushi, Crafted to Order" },
+      { title: "Maison Sushi — Artisanal Sushi, Crafted to Order" },
       {
         name: "description",
         content:
           "Sushi artisanal de qualité premium, préparé à la commande et livré chez vous. Découvrez nos plateaux, special rolls, ramen et bien plus.",
       },
-      { property: "og:title", content: "Edo-San Sushi" },
+      { property: "og:title", content: "Maison Sushi" },
       {
         property: "og:description",
         content: "Sushis frais et artisanaux.",
@@ -127,12 +127,12 @@ function Index() {
               })}
 
               <footer className="mt-20 border-t border-cream/10 pt-8 pb-32 text-sm text-muted-foreground lg:pb-8">
-                <p className="font-display text-2xl text-cream">Edo-San Sushi</p>
+                <p className="font-display text-2xl text-cream">Maison Sushi</p>
                 <p className="mt-2 max-w-md">
                   Maison de sushi artisanale. Préparé chaque jour avec des poissons sélectionnés et un riz koshihikari
                   cuit à la minute.
                 </p>
-                <p className="mt-4">© {new Date().getFullYear()} Edo-San — Tous droits réservés.</p>
+                <p className="mt-4">© {new Date().getFullYear()} Maison Sushi — Tous droits réservés.</p>
               </footer>
             </div>
           </main>
@@ -155,7 +155,7 @@ function PauseScreen() {
   return (
     <main className="min-h-screen bg-ink px-4 py-8 text-cream">
       <div className="mx-auto flex min-h-[calc(100vh-4rem)] max-w-3xl flex-col items-center justify-center text-center">
-        <img src="/edo-assets/01-Logo-Edo-San-Sushi-blanc.png" alt="Edo-San Sushi" className="h-24 w-24 object-contain" />
+        <img src="/restaurant-assets/logo.svg" alt="Maison Sushi" className="h-24 w-24 object-contain" />
         <div className="mt-8 inline-flex items-center gap-2 rounded-full border border-[#f4a23d]/35 bg-[#f4a23d]/10 px-4 py-2 text-sm font-semibold text-[#f4a23d]">
           <AlertTriangle className="h-4 w-4" />
           Commandes momentanément en pause
@@ -164,7 +164,7 @@ function PauseScreen() {
           Nous revenons vite.
         </h1>
         <p className="mt-5 max-w-2xl text-base leading-relaxed text-muted-foreground md:text-lg">
-          L'équipe Edo-San suspend les commandes quelques instants pour garder un service fluide et des préparations impeccables.
+          L'équipe suspend les commandes quelques instants pour garder un service fluide et des préparations impeccables.
           Merci pour votre patience, la boutique rouvrira dès que possible.
         </p>
         <a href="/admin" className="mt-8 inline-flex items-center justify-center rounded-full border border-cream/15 bg-ink-elevated px-5 py-3 text-sm font-semibold text-cream transition hover:border-crimson">
@@ -181,13 +181,13 @@ function ClosureScreen({ closure }: { closure: ClosureState | null }) {
   return (
     <main className="min-h-screen bg-ink px-4 py-8 text-cream">
       <div className="mx-auto flex min-h-[calc(100vh-4rem)] max-w-3xl flex-col items-center justify-center text-center">
-        <img src="/edo-assets/01-Logo-Edo-San-Sushi-blanc.png" alt="Edo-San Sushi" className="h-24 w-24 object-contain" />
+        <img src="/restaurant-assets/logo.svg" alt="Maison Sushi" className="h-24 w-24 object-contain" />
         <div className="mt-8 inline-flex items-center gap-2 rounded-full border border-[#f4a23d]/35 bg-[#f4a23d]/10 px-4 py-2 text-sm font-semibold text-[#f4a23d]">
           <AlertTriangle className="h-4 w-4" />
           Fermeture exceptionnelle
         </div>
         <h1 className="mt-6 font-display text-4xl leading-tight text-cream md:text-6xl">
-          Edo-San Sushi fait une courte pause.
+          Maison Sushi fait une courte pause.
         </h1>
         <p className="mt-5 max-w-2xl text-base leading-relaxed text-muted-foreground md:text-lg">
           La boutique est fermée du {formatClosureDate(closure.start)} au {formatClosureDate(closure.end)} inclus.

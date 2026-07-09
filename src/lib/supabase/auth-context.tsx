@@ -68,7 +68,7 @@ export function CustomerProvider({ children }: { children: ReactNode }) {
     const email = currentUser.email ?? "";
     const emailName = email.split("@")[0] || "Client";
     const firstName = metadataValue(currentUser, "first_name") || emailName;
-    const lastName = metadataValue(currentUser, "last_name") || "Edo-San";
+    const lastName = metadataValue(currentUser, "last_name") || "Client";
     const phone = metadataValue(currentUser, "phone") || "Non renseigné";
     const defaultAddress = metadataValue(currentUser, "default_address") || "Non renseignée";
 

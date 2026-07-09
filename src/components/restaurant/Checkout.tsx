@@ -226,7 +226,7 @@ export function Checkout({ onBack }: { onBack: () => void }) {
                 />
                 <Field
                   label="Rue"
-                  placeholder="Rue Marceau"
+                  placeholder="Votre rue"
                   value={address.street}
                   onChange={(v) => setAddress({ ...address, street: v })}
                 />
@@ -234,7 +234,7 @@ export function Checkout({ onBack }: { onBack: () => void }) {
               <div className="mt-3">
                 <Field
                   label="Ville"
-                  placeholder="Le Val"
+                  placeholder="Votre ville"
                   value={address.city}
                   onChange={(v) => setAddress({ ...address, city: v })}
                 />
@@ -663,7 +663,7 @@ function StripePaymentForm({
             customer: {
               authUserId: customerAuthUserId,
               firstName: billing.name.trim().split(/\s+/)[0] ?? "Client",
-              lastName: billing.name.trim().split(/\s+/).slice(1).join(" ") || "Edo-San",
+              lastName: billing.name.trim().split(/\s+/).slice(1).join(" ") || "Client",
               phone: billing.phone,
               email: billing.email,
               defaultAddress: `${address.number} ${address.street}, ${address.city}`.trim(),

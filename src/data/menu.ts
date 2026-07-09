@@ -182,7 +182,7 @@ const PRODUCT_IMAGE_EXTENSIONS: Record<string, string> = {
   "b-9": "png",
 };
 
-const productImage = (id: string) => `/edo-products/${id}.${PRODUCT_IMAGE_EXTENSIONS[id] ?? "jpg"}`;
+const productImage = (id: string) => `/restaurant-products/${id}.${PRODUCT_IMAGE_EXTENSIONS[id] ?? "jpg"}`;
 
 export const CATEGORIES: Category[] = [
   {
